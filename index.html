@@ -83,10 +83,13 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 
 <style>
 .alb{background:#fff}.alb .hd p{color:var(--mute);max-width:44em;margin:0}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 28px}
-.tabs button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--k);background:transparent;font:inherit;font-weight:600;font-size:15px;cursor:pointer;color:var(--k)}
-.tabs button[aria-pressed=true]{background:var(--k);color:var(--y)}
-#more[hidden]{display:none}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:22px 18px}
+.ab{display:grid;grid-template-columns:250px minmax(0,1fr);gap:40px;align-items:start;margin-top:40px}
+.tabs{display:flex;flex-direction:column;border-top:2px solid var(--k);position:sticky;top:88px}
+.tabs button{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:46px;padding:0 12px;border:0;border-bottom:1px solid var(--line);background:transparent;font:inherit;font-weight:600;font-size:15px;cursor:pointer;color:var(--k);text-align:left}
+.tabs button span{font-weight:500;color:var(--mute);font-size:14px}.tabs button:hover{background:var(--w)}
+.tabs button[aria-pressed=true]{background:var(--k);color:var(--y)}.tabs button[aria-pressed=true] span{color:var(--y)}
+@media(max-width:860px){.ab{grid-template-columns:1fr;gap:20px}.tabs{position:static;flex-direction:row;flex-wrap:wrap;gap:6px;border:0}.tabs button{border:1.5px solid var(--k);border-radius:999px;min-height:40px;padding:0 14px}.tabs button span{display:none}}
+#more[hidden]{display:none}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:22px 18px}
 .sh{all:unset;cursor:pointer;display:block}.sh:focus-visible{outline:3px solid var(--k);outline-offset:4px;border-radius:10px}
 .sh img{border-radius:6px;background:#fff;border:1px solid var(--line);transition:transform .2s,box-shadow .2s;aspect-ratio:480/340;width:100%}.sh:hover img{transform:translateY(-3px);box-shadow:0 14px 24px -14px rgba(0,0,0,.35)}
 .sh span{display:flex;gap:8px;font-size:14px;margin-top:10px;line-height:1.3;font-weight:500}.sh b{color:#d0342c;font-weight:800}
@@ -100,9 +103,9 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 <section class="alb" id="album"><div class="w">
   <div class="hd"><span class="tag">ПРИКЛАД ПРОЄКТУ</span><h2>Весь альбом — <span class="l"><span class="mk">62 листи.</span></span></h2>
   <p>Демонстраційна квартира, зроблена повністю в шаблоні: від обмірів до відомостей. Натисни на лист, щоб відкрити його великим. Так виглядатиме і твій комплект.</p></div>
-  <div class="tabs" id="tabs" role="toolbar" aria-label="Розділи альбому"></div>
-  <div class="grid" id="grid"></div>
-  <div style="text-align:center;margin-top:36px"><button class="btn" id="more">Показати всі 62 листи</button></div>
+  <div class="ab"><div class="tabs" id="tabs" role="toolbar" aria-label="Розділи альбому"></div>
+  <div><div class="grid" id="grid"></div>
+  <div style="text-align:center;margin-top:36px"><button class="btn" id="more">Показати всі 62 листи</button></div></div></div>
 </div></section>
 <div class="box" id="box" role="dialog" aria-modal="true" aria-label="Перегляд листа"><button id="bc" aria-label="Закрити">✕</button><button id="bp" aria-label="Попередній лист">←</button><img id="bi" alt=""><p id="bt"></p><button id="bn" aria-label="Наступний лист">→</button></div>
 
@@ -123,8 +126,8 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 .tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--w);margin-top:28px}
 .tg div{padding:16px 16px 16px 0;border-bottom:1px solid #333}.tg div:nth-child(even){padding-left:16px;border-left:1px solid #333}
 .tg b{color:var(--y);display:block}.tg span{color:#bdb9b0;font-size:15px}
-.tools .pic{border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.8);max-width:420px;justify-self:center}
-.panel{margin-top:clamp(48px,6vw,72px);background:#fff;border-radius:14px;padding:14px 18px;overflow-x:auto}.panel img{min-width:900px;width:100%}.pcap{color:#8f8b83;font-size:14px;margin-top:10px}
+.tools .pic{border-radius:8px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.9),0 0 0 1px #333;max-width:400px;justify-self:center}
+.panel{margin-top:clamp(48px,6vw,72px);background:#fff;border-radius:12px;padding:10px 14px;overflow-x:auto;max-width:780px}.panel img{min-width:700px;width:100%}.pcap{color:#8f8b83;font-size:14px;margin-top:10px}
 .note{color:#8f8b83;font-size:14px;margin-top:20px}
 @media(max-width:860px){.tools .row{grid-template-columns:1fr}.tools .pic{max-width:400px}}
 @media(max-width:560px){.tg{grid-template-columns:1fr}.tg div:nth-child(even){padding-left:0;border-left:0}}
@@ -134,7 +137,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
     <p style="color:#bdb9b0;max-width:36em">Власна вкладка ICE у Revit. У кожного інструмента є довідка з покроковими поясненнями.</p>
     <div class="tg" id="toolg"></div>
     <p class="note">«Електрика» — інструмент дизайнера для оформлення схем. Вона не замінює інженерний розрахунок електрика.</p></div>
-  <div class="pic"><img src="img/ice-electric.jpg" alt="Вікно інструмента ICE ELECTRIC: керування групами освітлення" width="823" height="1120" loading="lazy"></div>
+  <div class="pic"><img src="img/ice-electric.jpg" alt="Вікно інструмента ICE ELECTRIC: керування групами освітлення" width="763" height="1080" loading="lazy"></div>
 </div>
   <div class="panel"><img src="img/ice-panel.png" alt="Панель ICE TOOLS у Revit: 12 кнопок" width="1354" height="121" loading="lazy"></div><p class="pcap">Вкладка ICE у Revit — усі 12 інструментів.</p>
 </div></section>
@@ -158,7 +161,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 </style>
 <section class="author"><div class="w"><div class="row">
   <div><span class="tag">АВТОРКА</span><h2>Ганна Шихт, <span class="l">ICE.DESIGN.</span></h2><div class="big"><div><b>2012</b><span>у дизайні інтер'єру</span></div><div><b>2019</b><span>працюю в Revit</span></div><div><b>5</b><span>курсів Revit до своєї системи</span></div></div></div>
-  <div style="font-size:19px;font-weight:500;padding-top:8px"><p>Я архітекторка і дизайнерка інтер'єрів, викладала Revit. Шаблон виріс із моїх реальних об'єктів — квартир у ЖК, кафе, офісів, а не з теорії.</p><p>Я працюю в ньому щодня, тому знаю, що потрібно будівельнику, електрику і замовнику. Мої проєкти інтер'єрів — на <a href="https://conna.space">conna.space</a>.</p></div>
+  <div style="font-size:19px;font-weight:500;align-self:center;padding-top:40px"><p>Я архітекторка і дизайнерка інтер'єрів, викладала Revit. Шаблон виріс із моїх реальних об'єктів — квартир у ЖК, кафе, офісів, а не з теорії.</p><p>Я працюю в ньому щодня, тому знаю, що потрібно будівельнику, електрику і замовнику. Мої проєкти інтер'єрів — на <a href="https://conna.space">conna.space</a>.</p></div>
 </div></div></section>
 
 <style>
@@ -188,14 +191,14 @@ footer{background:var(--k);color:var(--w);padding:clamp(56px,7vw,88px) 0 28px}
 .fg{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:40px;padding-bottom:48px;border-bottom:1px solid #333}
 .fg h2{font-size:clamp(30px,3.6vw,44px)}.fg p{color:#bdb9b0;margin:0}
 .ct{list-style:none;padding:0;margin:0;border-top:2px solid var(--w)}.ct li{border-bottom:1px solid #333}.ct a{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding:14px 0;text-decoration:none;font-weight:600}.ct a span{color:#8f8b83;font-weight:500}.ct a:hover{color:var(--y)}
-.ph{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.ph>a{flex:1}.ic{display:flex;gap:8px;padding:8px 0}.ic a{width:44px;height:44px;border-radius:50%;background:var(--y);display:grid;place-items:center}.ic a:hover{background:var(--w)}.ic svg{width:20px;height:20px;fill:var(--k)}
+.ph{border-bottom:1px solid #333;padding-bottom:16px}.ph>a{border:0}.ms{display:flex;gap:8px;flex-wrap:wrap}.ms a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid #4a4843;text-decoration:none;font-weight:600;font-size:14px}.ms a:hover{border-color:var(--y);color:var(--y)}
 .fb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;font-size:14px;color:#8f8b83}.fb a{color:var(--w);text-decoration:none}
 @media(max-width:860px){.fg{grid-template-columns:1fr}}
 </style>
 <footer id="contacts"><div class="w">
   <div class="fg"><div><h2>Є питання? <span class="l" style="color:var(--y)">Пиши.</span></h2><p>Відповідаю особисто, найшвидше — в Telegram.</p></div>
   <ul class="ct"><li><a href="https://t.me/gannashykht">Telegram <span>@gannashykht</span></a></li><li><a href="https://www.instagram.com/ice.design_bp">Instagram <span>@ice.design_bp</span></a></li></ul>
-  <ul class="ct"><li class="ph"><a href="tel:+380674589925">Телефон <span>+380 67 458 99 25</span></a><div class="ic"><a href="tel:+380674589925" aria-label="Подзвонити"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg></a><a href="viber://chat?number=%2B380674589925" aria-label="Написати у Viber"><svg viewBox="0 0 24 24"><path d="M12 2C6.9 2 3 5.4 3 10.2c0 2.7 1.3 5 3.4 6.5V21l3.3-2.4c.8.2 1.5.3 2.3.3 5.1 0 9-3.4 9-8.7S17.1 2 12 2zm4.4 12.2c-.3.7-1.4 1.3-2 1.3-.5 0-1.1 0-3.3-1.2s-3.6-3.3-3.8-3.6c-.2-.3-1-1.3-1-2.5s.6-1.8.9-2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.6.8c-.1.2-.1.4 0 .6.3.6 1.6 2 2.8 2.4.2.1.4 0 .5-.1l.7-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .2 0 .6-.3 1.3z"/></svg></a><a href="https://wa.me/380674589925" aria-label="Написати у WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.4.2.5.3 0 .1 0 .6-.2 1.2z"/></svg></a></div></li></ul></div>
+  <ul class="ct"><li class="ph"><a href="tel:+380674589925">Телефон <span>+380 67 458 99 25</span></a><div class="ms"><a href="tel:+380674589925">Подзвонити</a><a href="viber://chat?number=%2B380674589925">Viber</a><a href="https://wa.me/380674589925">WhatsApp</a></div></li></ul></div>
   <div class="fb"><span>© 2026 ICE.DESIGN · ФОП Шихт Ганна Валеріївна</span><span><a href="https://conna.space">conna.space</a> · <a href="#top">Нагору ↑</a></span></div>
 </div></footer>
 
@@ -222,7 +225,7 @@ $('rows').innerHTML=[
 const S=[["000","Титульний лист",0],["001","Ролі та учасники",0],["002","Загальні дані",0],["003","Загальні дані",0],["101","Обмірний план",1],["102","3D вигляд існуючого стану",1],["103","План демонтажу перегородок",1],["104","3D вигляд демонтажу",1],["105","План монтажу перегородок",1],["106","3D вигляд монтажу перегородок",1],["107","План розміщення закладних",1],["108","3D розміщення закладних",1],["109","План після перепланування",1],["201","План сантехніки",2],["202","План опалення",2],["203","План вентиляції та кондиціонування",2],["204","План стель",2],["301","План розміщення освітлювальних приладів",3],["302","План груп світла та вимикачів",3],["303","План розеток та електровиводів",3],["401","План оздоблювальних матеріалів стін",4],["402","План підлог",4],["403","Розкладка плитки — санвузол",4],["404","Розкладка плитки — кухня",4],["405","План заповнення дверних прорізів",4],["501","План умеблювання",5],["502","План умеблювання — маркування",5],["503","3D схема",5],["504","3D схема",5],["505","3D схема",5],["506","3D схема",5],["601","План маркування розгорток",6],["602","Розгортки — передпокій",6],["603","Розгортки — передпокій 3D",6],["604","Розгортки — санвузол",6],["605","Розгортки — кухня-вітальня",6],["606","Розгортки — кухня-вітальня",6],["607","Розгортки — кухня-вітальня 3D",6],["608","Розгортки — спальня 3D",6],["609","Розгортки — спальня",6],["610","Розгортки — гардеробна",6],["611","Розгортки — балкон",6],["701","Меблі на замовлення",7],["702","Меблі на замовлення",7],["703","Меблі на замовлення",7],["704","Меблі на замовлення",7],["705","Меблі на замовлення",7],["801","Специфікації — всі елементи проєкту",8],["802","Специфікація сантехнічних приладів",8],["803","Специфікація освітлення",8],["804","Специфікація електрофурнітури",8],["805","Групи керування по приміщеннях",8],["806","Групи керування по приміщеннях",8],["807","Відомість оздоблення приміщень",8],["808","Специфікація плінтусів та підвіконь",8],["809","Специфікація дверей та вікон",8],["810","Специфікація меблів",8],["811","Специфікація обладнання",8],["812","Відомості за приміщеннями",8],["813","Відомості за приміщеннями",8],["814","Відомості за приміщеннями",8],["815","Відомість матеріалів за приміщеннями",8]];
 const SEC=['Загальні','Будівельні плани','Інженерні системи','Електрика','Оздоблення','Меблювання','Розгортки','Меблі на замовлення','Специфікації'];
 let cur=-1,view=S,k=0,last,all=false;
-$('tabs').innerHTML=`<button aria-pressed="true" data-s="-1">Усі листи · ${S.length}</button>`+SEC.map((n,i)=>`<button aria-pressed="false" data-s="${i}">${n}</button>`).join('');
+$('tabs').innerHTML=`<button aria-pressed="true" data-s="-1">Усі листи<span>${S.length}</span></button>`+SEC.map((n,i)=>`<button aria-pressed="false" data-s="${i}">${n}<span>${S.filter(x=>x[2]===i).length}</span></button>`).join('');
 const draw=()=>{view=cur<0?S:S.filter(x=>x[2]===cur);const cut=cur<0&&!all;$('more').hidden=!cut;$('grid').innerHTML=(cut?view.slice(0,12):view).map(([n,t],i)=>`<button class="sh" data-i="${i}"><img src="img/sheets/t${n}.jpg" alt="Лист ${n} · ${t}" width="480" height="340" loading="lazy"><span><b>${n}</b>${t}</span></button>`).join('')};
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.s;$('tabs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
 $('more').onclick=()=>{all=true;draw()};
