@@ -187,6 +187,26 @@ summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;f
 </div></div></section>
 
 <style>
+.ig{background:#fff}.ig .hd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.ig .hd p{color:var(--mute);max-width:36em;margin:0}
+.igs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:36px}
+.igs a{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line);transition:transform .2s}.igs a:hover{transform:translateY(-4px)}
+@media(max-width:860px){.ig .hd{grid-template-columns:1fr}.igs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.igs a{flex:0 0 62%;scroll-snap-align:start}}
+</style>
+<section class="ig" id="instagram"><div class="w">
+  <div class="hd"><div><span class="tag">INSTAGRAM</span><h2>Більше — <span class="l"><span class="mk">в Instagram.</span></span></h2>
+  <p>Моделі, сімейства, шпаргалки та розбори інструментів ICE TOOLS. Підписуйся, щоб не пропустити нове.</p></div>
+  <a class="btn" href="https://www.instagram.com/ice.design_bp">@ice.design_bp →</a></div>
+  <div class="igs">
+   <a href="https://www.instagram.com/ice.design_bp"><img src="img/ig/ig1.jpg" alt="Пост «До цього шаблону я йшла багато років»" width="540" height="675" loading="lazy"></a>
+   <a href="https://www.instagram.com/ice.design_bp"><img src="img/ig/ig2.jpg" alt="Шпаргалка «Що писати в який параметр»" width="540" height="675" loading="lazy"></a>
+   <a href="https://www.instagram.com/ice.design_bp"><img src="img/ig/ig3.jpg" alt="Пост «12 кнопок, які забирають рутину»" width="540" height="675" loading="lazy"></a>
+   <a href="https://www.instagram.com/ice.design_bp"><img src="img/ig/ig4.jpg" alt="Пост «Специфікація з фото за один клік»" width="540" height="675" loading="lazy"></a>
+   <a href="https://www.instagram.com/ice.design_bp"><img src="img/ig/ig5.jpg" alt="Пост «Набір профілів стелі»" width="540" height="675" loading="lazy"></a>
+  </div>
+</div></section>
+
+<style>
 footer{background:var(--k);color:var(--w);padding:clamp(56px,7vw,88px) 0 28px}
 .fg{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:40px;padding-bottom:48px;border-bottom:1px solid #333}
 .fg h2{font-size:clamp(30px,3.6vw,44px)}.fg p{color:#bdb9b0;margin:0}
