@@ -83,7 +83,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 
 <style>
 .alb{background:#fff}.alb .hd p{color:var(--mute);max-width:44em;margin:0}
-.tabs{display:flex;gap:8px;overflow-x:auto;margin:32px 0 28px;padding-bottom:4px;scrollbar-width:none}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 28px}
 .tabs button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--k);background:transparent;font:inherit;font-weight:600;font-size:15px;cursor:pointer;color:var(--k)}
 .tabs button[aria-pressed=true]{background:var(--k);color:var(--y)}
 #more[hidden]{display:none}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:22px 18px}
@@ -119,11 +119,12 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 </div></section>
 
 <style>
-.tools{background:var(--k);color:var(--w)}.tools .row{grid-template-columns:minmax(0,7fr) minmax(0,4fr);align-items:start}
+.tools{background:var(--k);color:var(--w)}.tools .row{grid-template-columns:minmax(0,7fr) minmax(0,4fr);align-items:center}
 .tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--w);margin-top:28px}
 .tg div{padding:16px 16px 16px 0;border-bottom:1px solid #333}.tg div:nth-child(even){padding-left:16px;border-left:1px solid #333}
 .tg b{color:var(--y);display:block}.tg span{color:#bdb9b0;font-size:15px}
-.tools .pic{border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.8);border:1px solid #333}
+.tools .pic{border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.8);max-width:420px;justify-self:center}
+.panel{margin-top:clamp(48px,6vw,72px);background:#fff;border-radius:14px;padding:14px 18px;overflow-x:auto}.panel img{min-width:900px;width:100%}.pcap{color:#8f8b83;font-size:14px;margin-top:10px}
 .note{color:#8f8b83;font-size:14px;margin-top:20px}
 @media(max-width:860px){.tools .row{grid-template-columns:1fr}.tools .pic{max-width:400px}}
 @media(max-width:560px){.tg{grid-template-columns:1fr}.tg div:nth-child(even){padding-left:0;border-left:0}}
@@ -133,8 +134,10 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
     <p style="color:#bdb9b0;max-width:36em">Власна вкладка ICE у Revit. У кожного інструмента є довідка з покроковими поясненнями.</p>
     <div class="tg" id="toolg"></div>
     <p class="note">«Електрика» — інструмент дизайнера для оформлення схем. Вона не замінює інженерний розрахунок електрика.</p></div>
-  <div class="pic"><img src="img/ice-finish.jpg" alt="Вікно інструмента ICE FINISH у Revit" width="970" height="1260" loading="lazy"></div>
-</div></div></section>
+  <div class="pic"><img src="img/ice-electric.jpg" alt="Вікно інструмента ICE ELECTRIC: керування групами освітлення" width="823" height="1120" loading="lazy"></div>
+</div>
+  <div class="panel"><img src="img/ice-panel.png" alt="Панель ICE TOOLS у Revit: 12 кнопок" width="1354" height="121" loading="lazy"></div><p class="pcap">Вкладка ICE у Revit — усі 12 інструментів.</p>
+</div></section>
 
 <style>
 .vid .row{align-items:start}.steps{list-style:none;padding:0;margin:0;border-top:2px solid var(--k);counter-reset:s}
@@ -185,13 +188,14 @@ footer{background:var(--k);color:var(--w);padding:clamp(56px,7vw,88px) 0 28px}
 .fg{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:40px;padding-bottom:48px;border-bottom:1px solid #333}
 .fg h2{font-size:clamp(30px,3.6vw,44px)}.fg p{color:#bdb9b0;margin:0}
 .ct{list-style:none;padding:0;margin:0;border-top:2px solid var(--w)}.ct li{border-bottom:1px solid #333}.ct a{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding:14px 0;text-decoration:none;font-weight:600}.ct a span{color:#8f8b83;font-weight:500}.ct a:hover{color:var(--y)}
+.ph{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.ph>a{flex:1}.ic{display:flex;gap:8px;padding:8px 0}.ic a{width:44px;height:44px;border-radius:50%;background:var(--y);display:grid;place-items:center}.ic a:hover{background:var(--w)}.ic svg{width:20px;height:20px;fill:var(--k)}
 .fb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;font-size:14px;color:#8f8b83}.fb a{color:var(--w);text-decoration:none}
 @media(max-width:860px){.fg{grid-template-columns:1fr}}
 </style>
 <footer id="contacts"><div class="w">
   <div class="fg"><div><h2>Є питання? <span class="l" style="color:var(--y)">Пиши.</span></h2><p>Відповідаю особисто, найшвидше — в Telegram.</p></div>
-  <ul class="ct"><li><a href="https://t.me/gannashykht">Telegram <span>@gannashykht</span></a></li><li><a href="https://www.instagram.com/ice.design_bp">Instagram <span>@ice.design_bp</span></a></li><li><a href="mailto:connasupervision@gmail.com">Email <span>connasupervision@gmail.com</span></a></li></ul>
-  <ul class="ct"><li><a href="tel:+380674589925">Телефон <span>+380 67 458 99 25</span></a></li><li><a href="viber://chat?number=%2B380674589925">Viber <span>+380 67 458 99 25</span></a></li><li><a href="https://wa.me/380674589925">WhatsApp <span>+380 67 458 99 25</span></a></li></ul></div>
+  <ul class="ct"><li><a href="https://t.me/gannashykht">Telegram <span>@gannashykht</span></a></li><li><a href="https://www.instagram.com/ice.design_bp">Instagram <span>@ice.design_bp</span></a></li></ul>
+  <ul class="ct"><li class="ph"><a href="tel:+380674589925">Телефон <span>+380 67 458 99 25</span></a><div class="ic"><a href="tel:+380674589925" aria-label="Подзвонити"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg></a><a href="viber://chat?number=%2B380674589925" aria-label="Написати у Viber"><svg viewBox="0 0 24 24"><path d="M12 2C6.9 2 3 5.4 3 10.2c0 2.7 1.3 5 3.4 6.5V21l3.3-2.4c.8.2 1.5.3 2.3.3 5.1 0 9-3.4 9-8.7S17.1 2 12 2zm4.4 12.2c-.3.7-1.4 1.3-2 1.3-.5 0-1.1 0-3.3-1.2s-3.6-3.3-3.8-3.6c-.2-.3-1-1.3-1-2.5s.6-1.8.9-2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.6.8c-.1.2-.1.4 0 .6.3.6 1.6 2 2.8 2.4.2.1.4 0 .5-.1l.7-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .2 0 .6-.3 1.3z"/></svg></a><a href="https://wa.me/380674589925" aria-label="Написати у WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.4.2.5.3 0 .1 0 .6-.2 1.2z"/></svg></a></div></li></ul></div>
   <div class="fb"><span>© 2026 ICE.DESIGN · ФОП Шихт Ганна Валеріївна</span><span><a href="https://conna.space">conna.space</a> · <a href="#top">Нагору ↑</a></span></div>
 </div></footer>
 
@@ -209,7 +213,7 @@ $('pains').innerHTML=[
 
 $('rows').innerHTML=[
  {t:'СИСТЕМА',h:'Колір на плані',l:'= марка = рядок у таблиці.',img:'plan-ozdoblennya',n:'401',c:'План оздоблювальних матеріалів стін',li:['Оздоблення стін, плінтуси, стеля — кольори на плані збігаються з легендою і специфікацією','Площа кожного оздоблення рахується сама, без Excel','Нові види без налаштувань: дублюєш вид — графіка вже правильна']},
- {t:'ОБМІРИ · ДЕМОНТАЖ · МОНТАЖ',h:'Будівельник',l:'бачить, що робити.',img:'3d-montazh',n:'106',c:'3D вигляд монтажу перегородок',r:1,li:['Обсяги демонтажу в м² і м³ автоматично, а не «на око»','Один план монтажу дає і кладку, і обсяги для закупівлі','3D монтажу і закладних — найзрозуміліші листи для бригади']},
+ {t:'ОБМІРИ · ДЕМОНТАЖ · МОНТАЖ',h:'Будівельник',l:'бачить, що робити.',img:'plan-montazhu',n:'105',c:'План монтажу перегородок',r:1,li:['Обсяги демонтажу в м² і м³ автоматично, а не «на око»','Один план монтажу дає і кладку, і обсяги для закупівлі','Специфікації стін, стяжки і ГК листів — прямо на листі, поруч із планом']},
  {t:'СВІТЛО Й ЕЛЕКТРИКА',h:'Групи, вимикачі,',l:'потужність — у моделі.',img:'svitlo-grupy',n:'302',c:'План груп світла та вимикачів',li:['Легенда розеток і вимикачів будується з того, що стоїть на плані','Потужність LED-стрічки рахується за її довжиною','Готова таблиця «група → споживачі → вимикач → потужність» для електрика']},
  {t:'МЕБЛІ НА ЗАМОВЛЕННЯ',h:'Меблі з розмірами',l:'для виробника.',img:'mebli',n:'702',c:'Меблі на замовлення',r:1,li:['Розгортки, 3D і план кожного виробу на одному листі','Серійні й індивідуальні меблі розрізняються одним поглядом на план','Матеріали меблів мають свою серію марок FM-, окремо від оздоблення M-']},
  {t:'СПЕЦИФІКАЦІЇ',h:'Специфікація —',l:'кошторис і список покупок.',img:'vidomist-materialiv',n:'807',tall:1,c:'Відомість оздоблення приміщень',li:['Фото матеріалів підтягуються за маркою одним кліком','Комплектація по приміщеннях — без ручного вписування','Колонки вартості й посилань ховаються під конкретного замовника']}
@@ -243,8 +247,8 @@ $('kitg').innerHTML=[
 $('toolg').innerHTML=[
  ['УП оздоблення','легенда сама збігається з кольорами плану'],['Фото матеріалів','специфікація з картинками за один клік'],
  ['Кольорові фільтри','20 фільтрів пакетно, без клацання вручну'],['Комплектація приміщень','відомості по кімнатах автоматично'],
- ['Параметри елементів','сторонні сімейства швидко входять у систему'],['Електрика','групи, клавіші, споживачі й потужність'],
- ['Робочі примітки','нотатки «що доробити» прямо в моделі'],['Аудит','звіт про файл: що порожнє чи зламане']
+ ['Параметри елементів','сторонні сімейства швидко входять у систему'],['Електрика','групи, вимикачі, споживачі й потужність'],
+ ['Робочі примітки','нотатки «що доробити» прямо в моделі'],['Аудит','звіт про файл: що порожнє чи зламане'],['УП матеріалів','зразки матеріалів без малювання вручну'],['Перенести фільтри','стандарт переходить у старі проєкти'],['Аудит сімейства','розбір чужого сімейства за хвилину'],['Майстерня','свої скрипти, які оновлення не зачіпає']
 ].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
 
 $('steps').innerHTML=[
