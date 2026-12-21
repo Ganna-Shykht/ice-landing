@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICE DESIGN — шаблон Revit для дизайнера інтер'єру</title>
+<meta name="claude:search" content="Лендинг Revit-шаблону для дизайнерів інтер'єру ICE DESIGN разом із плагіном ICE TOOLS і відеокурсом. Жовто-чорна сторінка з кадрами з Revit: 3D монтажу, специфікації з кольорами й фото, вікно плагіна. Розділи: що вирішує шаблон, комплект, інструменти, курс, авторка, питання.">
+<meta name="description" content="Revit-шаблон для дизайн-проєкту інтер'єру: одна модель — усі листи, специфікації й легенди оновлюються самі. Плагін ICE TOOLS і відеокурс.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--y:#FFC61E;--k:#141414;--bg:light-dark(#fff,#141414);--ink:light-dark(#141414,#f2f2f2);--mute:light-dark(#5a5a5a,#b5b5b5);--card:light-dark(#f4f4f2,#1f1f1f);--line:light-dark(#e4e4e0,#2c2c2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Roboto,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0 0 .5em;font-weight:900}h2{font-size:clamp(30px,4.4vw,48px)}h3{font-size:20px;line-height:1.2;font-weight:700}
+p{margin:0 0 1em}a{color:inherit}img{max-width:100%;height:auto;display:block}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:999px;background:var(--k);color:#fff;font-weight:700;text-decoration:none}.btn:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.btn.y{background:var(--y);color:var(--k)}.btn.o{background:transparent;border:2px solid currentColor;color:inherit}
+.shot{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 20px 50px rgba(0,0,0,.18)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:var(--y);color:var(--k)}nav .w{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:22px;letter-spacing:.02em;text-decoration:none}.nl{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap;font-weight:500}.nl a{text-decoration:none;padding:8px 0}
+.hero{background:var(--y);color:var(--k);padding:40px 0 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:end}
+.hero h1{font-size:clamp(38px,5.6vw,64px);margin-bottom:.4em}.hero .lead{font-size:20px;max-width:30em}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 20px}.facts{display:flex;gap:10px;flex-wrap:wrap;padding:0;list-style:none;margin:0 0 56px}
+.facts li{background:rgba(0,0,0,.08);border-radius:999px;padding:7px 14px;font-size:15px;font-weight:500}
+.hero .shot{border-radius:14px 14px 0 0;margin-bottom:0}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}.facts{margin-bottom:8px}.nl{display:none}}
+</style>
+<nav><div class="w"><a class="logo" href="#top">ICE.DESIGN</a><div class="nl"><a href="#system">Система</a><a href="#album">Альбом</a><a href="#kit">Комплект</a><a href="#tools">ICE TOOLS</a><a href="#course">Відео</a><a href="#faq">Питання</a></div><a class="btn" href="#buy">Купити шаблон</a></div></nav>
+<header class="hero" id="top"><div class="w">
+  <div>
+    <h1>Шаблон Revit, у якому інтер'єр збирається сам</h1>
+    <p class="lead">Одна модель — увесь робочий проєкт: від обмірів до відомостей. Змінили матеріал чи стіну — оновились план, легенда і специфікація.</p>
+    <div class="cta"><a class="btn" href="#buy">Купити шаблон</a><a class="btn o" href="#system">Як це працює</a></div>
+    <ul class="facts"><li>Revit 2024 і новіші</li><li>Плагін ICE TOOLS</li><li>Відеоінструкції в комплекті</li><li>6 місяців підтримки</li></ul>
+  </div>
+  <div class="shot"><img src="img/hero-3d.jpg" alt="3D-схема квартири з демонстраційного проєкту ICE DESIGN" width="1270" height="950"></div>
+</div></header>
+
+<style>
+.pain{background:var(--k);color:#f2f2f2}.pain .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:36px;background:#2a2a2a;border-radius:14px;overflow:hidden}
+.pain .g div{background:var(--k);padding:26px}.pain .g b{display:block;color:var(--y);font-size:19px;margin-bottom:6px}.pain .g span{color:#bdbdbd}
+@media(max-width:860px){.pain .g{grid-template-columns:1fr}}
+</style>
+<section class="pain"><div class="w">
+  <h2>Revit «з коробки» не створений для інтер'єру</h2>
+  <p style="color:#bdbdbd;max-width:42em">Я пройшла п'ять курсів з Revit і після кожного налаштовувала шаблон заново. Але жоден не був системою — лише набір листів і команд. Тому я зібрала свою.</p>
+  <div class="g" id="pains"></div>
+</div></section>
+
+<style>
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}.row+.row{margin-top:88px}.row.r .txt{order:2}
+.txt ul{padding:0;margin:18px 0 0;list-style:none}.txt li{padding:10px 0 10px 30px;border-top:1px solid var(--line);position:relative}
+.txt li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:12px;border-radius:3px;background:var(--y)}
+.tag{display:inline-block;background:var(--y);color:var(--k);font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+@media(max-width:860px){.row{grid-template-columns:1fr;gap:28px}.row.r .txt{order:0}}
+</style>
+<section id="system"><div class="w" id="rows"></div></section>
+
+<style>
+.alb{background:var(--k);color:#f2f2f2;padding-bottom:64px}.alb .hd{display:flex;gap:20px;align-items:end;justify-content:space-between;flex-wrap:wrap}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 20px 12px;margin:0 auto;max-width:1240px}
+.strip figure{flex:0 0 min(78vw,520px);scroll-snap-align:start;margin:0}.strip img{border-radius:10px;background:#fff;width:100%;height:auto}.strip figcaption{color:#bdbdbd;font-size:15px;margin-top:8px}
+.arr{display:flex;gap:8px}.arr button{width:48px;height:48px;border-radius:50%;border:2px solid #f2f2f2;background:none;color:#f2f2f2;font-size:20px;cursor:pointer}.arr button:focus-visible{outline:3px solid var(--y)}
+</style>
+<section class="alb" id="album"><div class="w hd"><div><h2>Приклад альбому — 70 листів</h2><p style="color:#bdbdbd;margin:0;max-width:40em">Демонстраційний проєкт, зроблений повністю в шаблоні: від обмірів до специфікацій. Так виглядатиме і твій комплект.</p></div><div class="arr"><button id="pv" aria-label="Попередній лист">←</button><button id="nx" aria-label="Наступний лист">→</button></div></div>
+<div class="strip" id="strip"></div></section>
+
+<style>
+.kit{background:var(--card)}.kg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:32px}
+.kg div{background:var(--bg);border-radius:14px;padding:22px;border:1px solid var(--line)}.kg b{display:block;font-size:13px;color:var(--mute);font-weight:500;margin-bottom:4px}.kg h3{margin-bottom:6px}.kg p{margin:0;color:var(--mute);font-size:16px}
+.sheets{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}.sheets li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+</style>
+<section class="kit" id="kit"><div class="w">
+  <h2>Що ти отримуєш</h2>
+  <p style="color:var(--mute);max-width:42em">Комплект Release 2.0 — готовий до роботи. Біля кожного листа в шаблоні є інструкція з оформлення, тож ти вчишся прямо у файлі.</p>
+  <div class="kg" id="kitg"></div>
+  <h3 style="margin-top:48px">Листи робочого проєкту — від обмірів до відомостей</h3>
+  <ul class="sheets" id="sheets"></ul>
+</div></section>
+
+<style>
+.tools{background:var(--k);color:#f2f2f2}.tools .row{align-items:start}.tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
+.tg div{background:#1f1f1f;border-radius:12px;padding:16px}.tg b{color:var(--y);display:block;margin-bottom:2px}.tg span{color:#bdbdbd;font-size:15px}
+.note{color:#9a9a9a;font-size:14px;margin-top:18px}
+@media(max-width:560px){.tg{grid-template-columns:1fr}}
+</style>
+<section class="tools" id="tools"><div class="w"><div class="row">
+  <div class="txt"><span class="tag">ICE TOOLS</span><h2>Плагін, який робить рутину за тебе</h2>
+    <p style="color:#bdbdbd">Власна вкладка ICE у Revit. У кожного інструмента є довідка з покроковими поясненнями.</p>
+    <div class="tg" id="toolg"></div>
+    <p class="note">«Електрика» — інструмент дизайнера для оформлення схем. Вона не замінює інженерний розрахунок електрика.</p>
+  </div>
+  <div class="shot" style="max-width:480px;justify-self:center"><img src="img/ice-finish.jpg" alt="Вікно інструмента ICE FINISH у Revit" width="970" height="1260" loading="lazy"></div>
+</div></div></section>
+
+<style>
+.course .box{background:var(--y);color:var(--k);border-radius:20px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:10px}.steps li{background:rgba(255,255,255,.55);border-radius:12px;padding:14px 18px}.steps b{display:block}
+@media(max-width:860px){.course .box{grid-template-columns:1fr}}
+</style>
+<section class="course" id="course"><div class="w"><div class="box">
+  <div><h2>Відеоінструкції: один урок — один лист</h2>
+    <p>Я показую весь шлях на своєму реальному проєкті — від порожнього шаблону до випуску комплекту креслень. Без води: що на листі, як він заповнюється і де мої лайфхаки.</p>
+    <p>Відео входять у комплект. Вони лежать у закритому Telegram-каналі: дивишся з комп'ютера чи телефона, повертаєшся до потрібного листа за хвилину.</p></div>
+  <ul class="steps" id="steps"></ul>
+</div></div></section>
+
+<style>
+.author .row{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.big div{border-top:3px solid var(--y);padding-top:12px}.big b{font-size:clamp(34px,5vw,52px);font-weight:900;display:block;line-height:1}.big span{color:var(--mute);font-size:15px}
+@media(max-width:860px){.author .row{grid-template-columns:1fr}}
+</style>
+<section class="author"><div class="w"><div class="row">
+  <div class="big"><div><b>2012</b><span>у дизайні інтер'єру</span></div><div><b>2019</b><span>працюю в Revit</span></div><div><b>5</b><span>курсів Revit пройдено до своєї системи</span></div></div>
+  <div class="txt"><span class="tag">Авторка</span><h2>Ганна, ICE.DESIGN</h2>
+    <p>Я архітекторка і дизайнерка інтер'єрів, викладала Revit. Шаблон виріс із моїх реальних об'єктів — квартир у ЖК, кафе, офісів, а не з теорії. Я працюю в ньому щодня, тому знаю, що потрібно будівельнику, електрику і замовнику.</p>
+    <p>Мої проєкти інтер'єрів — на <a href="https://conna.space">conna.space</a>.</p></div>
+</div></div></section>
+
+<style>
+.faq{background:var(--card)}details{background:var(--bg);border:1px solid var(--line);border-radius:12px;margin-top:10px}summary{cursor:pointer;padding:18px 20px;font-weight:700;min-height:44px;list-style:none}summary::after{content:"+";float:right;font-weight:900}details[open] summary::after{content:"−"}details p{padding:0 20px 18px;margin:0;color:var(--mute)}
+</style>
+<section class="faq" id="faq"><div class="w" style="max-width:860px">
+  <h2>Питання</h2><div id="faqs"></div>
+</div></section>
+
+<style>
+.buy{background:var(--y);color:var(--k)}.price{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;margin-top:28px;background:#fff;border-radius:20px;padding:clamp(24px,4vw,44px)}.pl ul{padding:0;margin:12px 0 0;list-style:none}.pl li{padding:8px 0 8px 26px;position:relative;border-top:1px solid #eee}.pl li::before{content:"";position:absolute;left:2px;top:16px;width:11px;height:11px;border-radius:3px;background:var(--y)}.pl b{font-size:22px}.pr{display:flex;flex-direction:column;gap:14px;justify-content:center;align-items:flex-start}.sum{font-size:clamp(40px,6vw,64px);font-weight:900;line-height:1}.pr small{color:#555;font-size:15px}@media(max-width:760px){.price{grid-template-columns:1fr}}
+footer{background:var(--k);color:#9a9a9a;font-size:14px;padding:28px 0}footer .w{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between}footer a{color:#f2f2f2}
+</style>
+<section class="buy" id="buy"><div class="w">
+  <h2>Почни наступний проєкт уже в системі</h2>
+  <div class="price"><div class="pl"><b>Шаблон ICE DESIGN</b><ul><li>Шаблон RTE з листами 000–901</li><li>Плагін ICE TOOLS</li><li>Відеоінструкції до кожного листа й інструмента</li><li>Шпаргалки, параметри, шрифт, гарячі клавіші</li><li>6 місяців підтримки</li></ul></div>
+  <div class="pr"><span class="sum">13 000 грн</span><a class="btn" href="https://t.me/gannashykht">Купити в Telegram</a><small>Напиши мені — надішлю реквізити, а після оплати комплект і доступ до відео.</small></div></div>
+</div></section>
+<footer><div class="w"><span>© 2026 ICE.DESIGN</span><span><a href="https://instagram.com/ice.design_bp">Instagram @ice.design_bp</a> · <a href="https://conna.space">conna.space</a></span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+$('pains').innerHTML=[
+ ['Специфікації вручну','Кожну таблицю і легенду доводиться вести окремо від моделі.'],
+ ['На плані одне, в таблиці інше','Марки, кольори й площі розходяться після кожної правки.'],
+ ['Світло в Excel','Групи, вимикачі й потужність рахуються десь поза проєктом.'],
+ ['Кожен проєкт з нуля','Види, фільтри, листи — налаштування щоразу заново.'],
+ ['Будівельник плутається','Незрозуміло, що демонтувати, що будувати і де прорізи.'],
+ ['Чужі параметри','Роками накопичений хаос у старих шаблонах і сімействах.']
+].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+
+$('rows').innerHTML=[
+ {t:'Система, а не листи',h:'Колір на плані = марка = рядок у таблиці',img:'plan-ozdoblennya.jpg',w:1600,hh:1022,alt:'План оздоблювальних матеріалів стін зі специфікацією і експлікацією',li:['Оздоблення стін OS 01–20, плінтуси SK 01–05, стеля CP 01–04 — кольори на плані збігаються з легендою','Площа кожного оздоблення рахується сама, без Excel','Нові види без налаштувань: дублюєш вид — графіка вже правильна']},
+ {t:'Обміри, демонтаж, монтаж',h:'Будівельник бачить, що робити',img:'3d-montazh.jpg',w:1320,hh:1180,alt:'3D монтажу перегородок',r:1,li:['Обсяги демонтажу в м² і м³ автоматично, а не «на око»','Один план монтажу дає і кладку, і обсяги для закупівлі','3D монтажу і закладних — найзрозуміліші листи для бригади']},
+ {t:'Специфікації',h:'Специфікація як кошторис і список покупок',img:'vidomist-materialiv.jpg',w:1240,hh:1160,alt:'Відомість оздоблення приміщень з фото матеріалів',li:['Фото матеріалів підтягуються за маркою одним кліком','Комплектація по приміщеннях — без ручного вписування','Колонки вартості й посилань ховаються під конкретного замовника']},
+ {t:'Розгортки і меблі',h:'Меблі на замовлення — з розмірами для виробника',img:'mebli.jpg',w:1350,hh:1180,alt:'Лист меблів на замовлення: кухня в 3D, розгортки і план з розмірами',r:1,li:['Розгортки з 3D кожної стіни: марка на розгортці = рядок у відомості','Серійні й індивідуальні меблі розрізняються одним поглядом на план','Матеріали меблів мають свою серію марок FM-, окремо від оздоблення M-']},
+ {t:'Світло й електрика',h:'Групи, вимикачі й потужність — у моделі',img:'spec-svitlo.jpg',w:1260,hh:1080,alt:'Специфікація елементів освітлення з зображеннями',li:['Легенда розеток і вимикачів будується з того, що стоїть на плані','Потужність LED-стрічки рахується за її довжиною','Готова таблиця «група → споживачі → вимикач → потужність» для електрика']}
+].map(o=>`<div class="row${o.r?' r':''}"><div class="txt"><span class="tag">${o.t}</span><h2>${o.h}</h2><ul>${o.li.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="shot"><img src="img/${o.img}" alt="${o.alt}" width="${o.w}" height="${o.hh}" loading="lazy"></div></div>`).join('');
+
+$('strip').innerHTML=[[1,'000 · Титульний лист'],[9,'104 · 3D демонтажу'],[11,'106 · 3D монтажу перегородок'],[22,'302 · Групи світла і вимикачі'],[25,'401 · Оздоблення стін'],[27,'403 · Розкладка плитки'],[33,'503 · 3D-схема'],[36,'506 · 3D-схема'],[44,'607 · Розгортки кухні-вітальні'],[51,'702 · Меблі на замовлення'],[60,'805 · Специфікація освітлення'],[61,'Групи керування по приміщеннях']].map(([n,c])=>`<figure><img src="img/album/${n}.jpg" alt="Лист ${c}" width="900" height="636" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+const st=$('strip'),mv=d=>st.scrollBy({left:d*st.querySelector('figure').offsetWidth,behavior:'smooth'});$('pv').onclick=()=>mv(-1);$('nx').onclick=()=>mv(1);
+$('kitg').innerHTML=[
+ ['01','Шаблон ICE DESIGN','Файл RTE з листами 000–901, фільтрами, видами і специфікаціями.'],
+ ['02','Правила заповнення','16 карток-шпаргалок: що куди писати в параметрах.'],
+ ['03','Загальні параметри','Єдина система ICE.DESIGN для своїх і сторонніх сімейств.'],
+ ['04','Плагін ICE TOOLS','Інструменти для оздоблення, фільтрів, фото, електрики й аудиту.'],
+ ['05','Гарячі клавіші і шрифт','Набір клавіш і шрифт Roboto з ліцензією.'],
+ ['06','ICE PROJECT STANDARD','Готова структура папок усього дизайн-проєкту.']
+].map(([n,a,b])=>`<div><b>${n}</b><h3>${a}</h3><p>${b}</p></div>`).join('');
+
+$('sheets').innerHTML=['Титул і зміст','Обміри','Демонтаж','Монтаж перегородок','Закладні','Сантехніка','Тепла підлога','Вентиляція','Стелі','Світло і вимикачі','Розетки','Оздоблення стін','Підлоги','Плитка','Двері','Меблі','Розгортки','Меблі на замовлення','Специфікації','Відомості оздоблення'].map(s=>`<li>${s}</li>`).join('');
+
+$('toolg').innerHTML=[
+ ['УП оздоблення','легенда сама збігається з кольорами плану'],
+ ['Фото матеріалів','специфікація з картинками за один клік'],
+ ['Кольорові фільтри','20 фільтрів пакетно, без клацання вручну'],
+ ['Комплектація приміщень','відомості по кімнатах автоматично'],
+ ['Параметри елементів','сторонні сімейства швидко входять у систему'],
+ ['Електрика','групи, клавіші, споживачі й потужність'],
+ ['Робочі примітки','нотатки «що доробити» прямо в моделі'],
+ ['Аудит','звіт про файл: що порожнє чи зламане']
+].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+
+$('steps').innerHTML=[
+ ['Вступ і встановлення','комплект, налаштування, логіка шаблону'],
+ ['Уроки по листах','кожен лист робочого проєкту окремо'],
+ ['Інструменти ICE TOOLS','кожна кнопка плагіна на прикладі'],
+ ['Реальний проєкт','від порожнього шаблону до випуску']
+].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('');
+
+$('faqs').innerHTML=[
+ ['Яка версія Revit потрібна?','Revit 2024 або новіша. Плагін ICE TOOLS працює через pyRevit — як його встановити, показано в курсі.'],
+ ['Я працюю в ArchiCAD або AutoCAD. Підійде?','Так, якщо ти переходиш на Revit. Шаблон дає готову систему, тож не треба налаштовувати все з нуля, а курс веде від першого листа.'],
+ ['Чи можна використати шаблон у старому проєкті?','Оновлення не переносяться в старі проєкти автоматично. Стандарт можна перенести вибірково — наприклад, фільтри інструментом «Перенести фільтри».'],
+ ['Чи можна підключити свої сімейства?','Так. Інструмент «Параметри елементів» допомагає заповнити параметри ICE.DESIGN у будь-якому сімействі, і воно потрапляє в ті самі специфікації.'],
+ ['Що входить у підтримку?','6 місяців підтримки після покупки: відповідаю на питання з роботи в шаблоні та плагіні.']
+].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
