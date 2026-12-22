@@ -49,7 +49,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
   <div>
     <h1>Шаблон Revit, <span class="l">у якому інтер'єр збирається сам.</span></h1>
     <p class="lead">Одна модель — увесь робочий проєкт: від обмірів до відомостей. Змінили матеріал чи стіну — оновились план, легенда і специфікація.</p>
-    <div class="cta"><a class="btn" href="#buy">Купити за 13 000 грн</a><a class="btn o" href="#album">Переглянути альбом</a></div>
+    <div class="cta"><a class="btn" href="#buy">Купити за 13 000 грн</a><a class="btn o" href="#album">Переглянути альбом ↓</a></div>
     <ul class="facts"><li>Revit 2024 і новіші</li><li>Плагін ICE TOOLS</li><li>Відеоінструкції в комплекті</li><li>6 місяців підтримки</li></ul>
   </div>
   <div class="hv"><div class="card"><img src="img/hero-3d.jpg" alt="3D-схема квартири з демонстраційного проєкту, зробленого в шаблоні ICE DESIGN" width="1400" height="1050"></div>
@@ -157,7 +157,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 <style>
 .author{background:var(--y)}.author .row{grid-template-columns:minmax(0,6fr) minmax(0,6fr);align-items:start}
 .big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--k);margin-top:8px}.big div{padding:16px 12px 0 0}
-.big b{font-size:clamp(40px,5vw,60px);font-weight:800;letter-spacing:-.04em;display:block;line-height:1}.big span{font-size:15px;font-weight:600}
+.big b{font-size:clamp(34px,5vw,60px);font-weight:800;letter-spacing:-.04em;display:block;line-height:1}.big span{font-size:15px;font-weight:600}
 </style>
 <section class="author"><div class="w"><div class="row">
   <div><span class="tag">АВТОРКА</span><h2>Ганна Шихт, <span class="l">ICE.DESIGN.</span></h2><div class="big"><div><b>2012</b><span>у дизайні інтер'єру</span></div><div><b>2019</b><span>працюю в Revit</span></div><div><b>5</b><span>курсів Revit до своєї системи</span></div></div></div>
@@ -174,7 +174,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 <section class="buy" id="buy"><div class="w">
   <h2>Почни наступний проєкт <span class="l" style="color:var(--y)">уже в системі.</span></h2>
   <div class="price"><div class="pl"><h3>Шаблон ICE DESIGN — повний комплект</h3><ul><li>Шаблон RTE з листами 000–815</li><li>Плагін ICE TOOLS</li><li>Відеоінструкції до кожного листа й інструмента</li><li>16 шпаргалок, загальні параметри, шрифт, гарячі клавіші</li><li>Структура папок ICE PROJECT STANDARD</li><li>6 місяців підтримки</li></ul></div>
-  <div class="pr"><span class="sum">13 000 грн</span><a class="btn" href="https://t.me/gannashykht">Купити в Telegram</a><small>Напиши мені @gannashykht — надішлю реквізити, а після оплати комплект і доступ до відео.</small></div></div>
+  <div class="pr"><span class="sum">13 000 грн</span><a class="btn" href="https://t.me/gannashykht">Купити в Telegram</a><small>Напиши мені <a href="https://t.me/gannashykht">@gannashykht</a> — надішлю реквізити, а після оплати комплект і доступ до відео.</small></div></div>
 </div></section>
 
 <style>
@@ -222,6 +222,11 @@ footer{background:var(--k);color:var(--w);padding:clamp(56px,7vw,88px) 0 28px}
   <div class="fb"><span>© 2026 ICE.DESIGN · ФОП Шихт Ганна Валеріївна</span><span><a href="https://conna.space">conna.space</a> · <a href="#top">Нагору ↑</a></span></div>
 </div></footer>
 
+<style>
+@media(max-width:860px){.author .row{grid-template-columns:1fr;gap:28px}.author .row>div:last-child{padding-top:0!important}}
+details p a,.pr small a{font-weight:700;color:var(--k);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+@media(max-width:600px){.cta{flex-direction:column;align-items:flex-start;gap:18px}.cta .btn{width:100%;justify-content:center}.cta .btn.o{width:auto;border:0;min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}}
+</style>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -263,15 +268,15 @@ $('kitg').innerHTML=[
  ['02','Правила заповнення','16 карток-шпаргалок: що куди писати в параметрах.'],
  ['03','Загальні параметри','Єдина система ICE.DESIGN для своїх і сторонніх сімейств.'],
  ['04','Плагін ICE TOOLS','Інструменти для оздоблення, фільтрів, фото, електрики й аудиту.'],
- ['05','Гарячі клавіші і шрифт','Набір клавіш і шрифт Roboto з ліцензією.'],
+ ['05','Гарячі клавіші і шрифт','Набір гарячих клавіш і шрифт Roboto.'],
  ['06','ICE PROJECT STANDARD','Готова структура папок усього дизайн-проєкту.']
 ].map(([n,a,b])=>`<div><b>${n}</b><h3>${a}</h3><p>${b}</p></div>`).join('');
 
 $('toolg').innerHTML=[
  ['УП оздоблення','легенда сама збігається з кольорами плану'],['Фото матеріалів','специфікація з картинками за один клік'],
- ['Кольорові фільтри','20 фільтрів пакетно, без клацання вручну'],['Комплектація приміщень','відомості по кімнатах автоматично'],
+ ['Кольорові фільтри','пакетне створення фільтрів з легким налаштуванням графіки'],['Комплектація приміщень','відомості по кімнатах автоматично'],
  ['Параметри елементів','сторонні сімейства швидко входять у систему'],['Електрика','групи, вимикачі, споживачі й потужність'],
- ['Робочі примітки','нотатки «що доробити» прямо в моделі'],['Аудит','звіт про файл: що порожнє чи зламане'],['УП матеріалів','зразки матеріалів без малювання вручну'],['Перенести фільтри','стандарт переходить у старі проєкти'],['Аудит сімейства','розбір чужого сімейства за хвилину'],['Майстерня','свої скрипти, які оновлення не зачіпає']
+ ['Робочі примітки','нотатки «що доробити» прямо в моделі'],['Аудит','звіт про файл: що порожнє чи зламане'],['УП матеріалів','зразки матеріалів без малювання вручну'],['Перенести фільтри','копіювання фільтрів разом із графічними налаштуваннями'],['Аудит сімейства','розбір чужого сімейства за хвилину'],['Майстерня','свої скрипти, які додаєш разово під конкретну ситуацію']
 ].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
 
 $('steps').innerHTML=[
@@ -283,9 +288,9 @@ $('faqs').innerHTML=[
  ['Чи потрібно знати Revit?','Так, потрібні базові знання програми: стіни, види, листи, сімейства, специфікації. Шаблон і відео вчать працювати в моїй системі, а не основам Revit з нуля.'],
  ['Яка версія Revit потрібна?','Revit 2024 або новіша. Плагін ICE TOOLS працює через pyRevit — як його встановити, показано у відео.'],
  ['Я працюю в ArchiCAD або AutoCAD. Підійде?','Підійде, якщо ти вже переходиш на Revit і знаєш його основи. Тоді шаблон дасть готову систему, і не доведеться налаштовувати все з нуля, а відео проведуть від першого листа до останнього.'],
- ['Чи можна використати шаблон у старому проєкті?','Оновлення не переносяться в старі проєкти автоматично. Стандарт можна перенести вибірково — наприклад, фільтри інструментом «Перенести фільтри».'],
+ ['Чи можна використати шаблон у старому проєкті?','Оновлення не переносяться в старі проєкти автоматично. Стандарт можна перенести вибірково — наприклад, скопіювати фільтри разом із графікою інструментом «Перенести фільтри».'],
  ['Чи можна підключити свої сімейства?','Так. Інструмент «Параметри елементів» допомагає заповнити параметри ICE.DESIGN у будь-якому сімействі, і воно потрапляє в ті самі специфікації.'],
- ['Як купити і що входить у підтримку?','Напиши мені в Telegram @gannashykht — надішлю реквізити, а після оплати комплект і доступ до відео. Пів року після покупки відповідаю на питання з роботи в шаблоні та плагіні.']
+ ['Як купити і що входить у підтримку?','Напиши мені в Telegram <a href="https://t.me/gannashykht">@gannashykht</a> — надішлю реквізити, а після оплати комплект і доступ до відео. Пів року після покупки відповідаю на питання з роботи в шаблоні та плагіні.']
 ].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 }
 </script>
