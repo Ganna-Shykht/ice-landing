@@ -1,0 +1,6 @@
+.consent{position:fixed;right:16px;bottom:16px;z-index:60;max-width:420px;background:#fff;color:#151515;border:1px solid #dcd8cf;border-radius:16px;box-shadow:0 18px 44px -14px rgba(0,0,0,.45);padding:18px 20px;font-size:15px;line-height:1.5}
+.consent p{margin:0}
+.consent div{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.consent button{min-height:44px;padding:0 20px;border-radius:999px;border:2px solid #151515;background:transparent;color:#151515;font:inherit;font-weight:700;cursor:pointer}
+.consent button.yes{background:#151515;color:#fff}
+@media(max-width:520px){.consent{left:10px;right:10px;bottom:10px;max-width:none;padding:14px 16px}}
